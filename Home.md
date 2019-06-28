@@ -22,18 +22,6 @@ At an unconference the agenda for the day is set by participants expressing ques
 
 [[Session 1 - gorilla | https://etherpad.net/p/oubs-cms-s1-gorilla ]]
 
-[[Session 1 - tortoise | https://etherpad.net/p/oubs-cms-s1-tortoise ]]
-
-[[Session 1 - dolphin | https://etherpad.net/p/oubs-cms-s1-dolphin ]]
-
-[[Session 1 - bear | https://etherpad.net/p/oubs-cms-s1-bear ]]
-
-[[Session 1 - snake | https://etherpad.net/p/oubs-cms-s1-snake ]]
-
-[[Session 1 - rabbit | https://etherpad.net/p/oubs-cms-s1-rabbit ]]
-
-[[Session 1 - parrot | https://etherpad.net/p/oubs-cms-s1-parrot ]]
-
 
 ### Session 2
 
@@ -48,16 +36,4 @@ At an unconference the agenda for the day is set by participants expressing ques
 [[Session 2 - penguin | https://etherpad.net/p/oubs-cms-s2-penguin ]]
 
 [[Session 2 - gorilla | https://etherpad.net/p/oubs-cms-s2-gorilla ]]
-
-[[Session 2 - tortoise | https://etherpad.net/p/oubs-cms-s2-tortoise ]]
-
-[[Session 2 - dolphin | https://etherpad.net/p/oubs-cms-s2-dolphin ]]
-
-[[Session 2 - bear | https://etherpad.net/p/oubs-cms-s2-bear ]]
-
-[[Session 2 - snake | https://etherpad.net/p/oubs-cms-s2-snake ]]
-
-[[Session 2 - rabbit | https://etherpad.net/p/oubs-cms-s2-rabbit ]]
-
-[[Session 2 - parrot | https://etherpad.net/p/oubs-cms-s2-parrot ]]
 
