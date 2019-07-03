@@ -8,11 +8,13 @@ The aim of the unconference was to explore the radical potential of mobile techn
 
 At an unconference the agenda for the day is set by participants expressing questions or subject areas that they feel are important to work on. Participants came up with the following suggestions.  As we were a small group we decided to stay together and talk about all subjects as one group and Lloyd made the suggestion that all participants ought to write something here to reflect their contribution and learning from the time we had together.
 
+* Introduction & context to why people are here and why this unconference is happening - Kayleigh
+* What do we mean by organising - what how and why? - Jamie
+* From networks of radical alliance to networks of revolutionary solidarity?  "stopping the system" vs "creating alternative spaces" - Peter
 * Revolutionary Hacks - Peter
 * Technology is rubbish? - Lauren
 * The invisible activists - Lauren
-* What do we mean by organising - what how and why? - Jamie
-* From networks of radical alliance to networks of revolutionary solidarity?  "stopping the system" vs "creating alternative spaces" - Peter
+
 
 [[There is a Google Doc here | https://docs.google.com/document/d/1jxkZvrAoInC7viWGnOPPbazXvasoJj5ujf-KOqVANI0/edit?usp=sharing]] for everyone's contributions (this is to avoid complications that might arise with editing this wiki!)
 
